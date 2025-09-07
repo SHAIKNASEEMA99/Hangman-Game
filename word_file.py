@@ -1,0 +1,21 @@
+words=[
+    "naseema",
+    "apple",
+    "attitude",
+    "beautiful",
+    "nirmala",
+    "goal",
+    "naughty",
+    "successful",
+    "goodJob",
+    "wonderful",
+    "super",
+    "puppy",
+    "pandu",
+    "trip",
+    "beach",
+    "flower",
+    "fruits",
+    "mobile",
+    "ant"
+]
